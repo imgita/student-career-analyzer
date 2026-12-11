@@ -1,0 +1,44 @@
+# Virtual environment
+
+.venv/
+venv/
+
+# Environment variables
+
+.env
+.env.\*
+!.env.example
+
+# Python cache
+
+**pycache**/
+\*.pyc
+
+# Testing cache
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Application logs
+
+logs/
+\*.log
+
+# Streamlit secrets
+
+.streamlit/secrets.toml
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+
+
+# Original project assignment
+Gen_AI_Project_01.pdf
