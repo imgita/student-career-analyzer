@@ -26,6 +26,12 @@ st.subheader(
     "AI-Powered Career Guidance and Placement Preparation"
 )
 
+st.info(
+    "This application uses an external AI service. "
+    "Please avoid entering confidential or sensitive "
+    "personal information."
+)
+
 
 # Sidebar
 
@@ -76,11 +82,11 @@ if student_profile is not None and target_role is not None:
             "Career analysis completed successfully!"
         )
 
-    except Exception as e:
-
-        st.error("Career analysis failed.")
-
-        # st.error(str(e))
+    except Exception:
+        st.error(
+            "Career analysis failed. "
+            "Please try again after some time."
+        )
 
 # Display career assessment results
 
