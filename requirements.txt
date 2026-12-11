@@ -1,1 +1,8 @@
+streamlit
+langchain
+langchain-core
+langchain-groq
+groq
+pydantic>=2.0,<3.0
+python-dotenv
 reportlab
